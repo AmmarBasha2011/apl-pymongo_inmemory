@@ -1,0 +1,20 @@
+{
+  "name": "pymongo_inmemory",
+  "package": "pymongo_inmemory",
+  "version": "1.0.0",
+  "title": "مكتبة pymongo_inmemory — مكتبة pymongo_inmemory للغة APL للغة APL",
+  "description": "مكتبة pymongo_inmemory للغة APL. كلمات عربية للغة APL تلف حزمة pymongo_inmemory.",
+  "entry": "pymongo_inmemory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymongo_inmemory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymongo_inmemory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymongo_inmemory"
+}
