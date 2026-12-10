@@ -3,7 +3,7 @@
  "package": "pymongo_inmemory",
  "version": "1.0.0",
  "title": "مكتبة pymongo_inmemory للغة APL",
- "description": "مكتبة pymongo_inmemory للغة APL. كلمات عربية للغة APL تلف حزمة pymongo_inmemory.",
+ "description": "قاعدة MongoDB مؤقتة في الذاكرة بأسماء عربية: التحميل والسياق.",
  "entry": "pymongo_inmemory_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
